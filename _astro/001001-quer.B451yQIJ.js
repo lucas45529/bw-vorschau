@@ -1,0 +1,1 @@
+var e=`/bw-vorschau/_astro/001001-quer.DRmbAPMT.avif`;export{e as default};

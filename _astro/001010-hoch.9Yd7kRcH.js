@@ -1,0 +1,1 @@
+var e=`/bw-vorschau/_astro/001010-hoch.DTrfaYQC.avif`;export{e as default};

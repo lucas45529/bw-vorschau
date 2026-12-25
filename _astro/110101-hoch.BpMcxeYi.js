@@ -1,0 +1,1 @@
+var e=`/bw-vorschau/_astro/110101-hoch.FzbLIDIA.avif`;export{e as default};
