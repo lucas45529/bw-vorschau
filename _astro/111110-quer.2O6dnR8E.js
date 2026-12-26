@@ -1,1 +1,0 @@
-var e=`/bw-vorschau/_astro/111110-quer.BADskeCp.avif`;export{e as default};

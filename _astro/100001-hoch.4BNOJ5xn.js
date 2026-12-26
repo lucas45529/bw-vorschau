@@ -1,1 +1,0 @@
-var e=`/bw-vorschau/_astro/100001-hoch.CMs-3XSQ.avif`;export{e as default};

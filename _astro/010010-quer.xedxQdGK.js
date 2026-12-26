@@ -1,1 +1,0 @@
-var e=`/bw-vorschau/_astro/010010-quer.RAOMo9FP.avif`;export{e as default};

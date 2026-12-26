@@ -1,0 +1,1 @@
+var e={src:`/bw-vorschau/_astro/001110-quer.B1vQU4-5.avif`,width:3840,height:2160,format:`avif`};export{e as default};

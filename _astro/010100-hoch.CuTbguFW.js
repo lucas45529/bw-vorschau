@@ -1,0 +1,1 @@
+var e={src:`/bw-vorschau/_astro/010100-hoch.DTKUIihd.avif`,width:1935,height:2400,format:`avif`};export{e as default};

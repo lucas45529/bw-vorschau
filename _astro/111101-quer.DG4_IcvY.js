@@ -1,1 +1,0 @@
-var e=`/bw-vorschau/_astro/111101-quer.cuK-EKMq.avif`;export{e as default};
